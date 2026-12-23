@@ -628,35 +628,6 @@
             margin-top: 1.5rem;
         }
 
-        .placeholder {
-            width: 100%;
-            border-radius: 10px;
-            background: linear-gradient(135deg, var(--mint), var(--blush));
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            border: 2px dashed var(--gold-light);
-            font-size: 2.5rem;
-        }
-
-        .placeholder span {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.7rem;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--gold-dark);
-        }
-
-        .placeholder.photo {
-            aspect-ratio: 4 / 3;
-        }
-
-        .placeholder.upi {
-            aspect-ratio: 9 / 16;
-        }
-
         /* ===== SHAGUN ENVELOPE ===== */
         .gift-section {
             background: linear-gradient(180deg, var(--cream) 0%, var(--blush) 50%, var(--cream) 100%);
@@ -1477,7 +1448,7 @@
 
         <div class="screenshot-section" id="screenshotReveal">
             <div class="screenshot-frame">
-                <div class="placeholder upi">📱<span>UPI screenshot goes here</span></div>
+                <img src="upi-screenshot.png" alt="UPI payment of ₹15,000 to Anirudh">
             </div>
             <div class="refund-zone" id="refundZone">
                 <button class="refund-btn" id="refundBtn">Request a refund 🙅</button>
